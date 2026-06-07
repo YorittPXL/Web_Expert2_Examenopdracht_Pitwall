@@ -1,0 +1,723 @@
+{
+  "circuits": [
+    {
+      "id": "spa",
+      "name": "Spa-Francorchamps",
+      "country": "Belgium",
+      "latitude": 50.4372,
+      "longitude": 5.9714
+    },
+    {
+      "id": "zolder",
+      "name": "Circuit Zolder",
+      "country": "Belgium",
+      "latitude": 50.9903,
+      "longitude": 5.2572
+    },
+    {
+      "id": "zandvoort",
+      "name": "Circuit Zandvoort",
+      "country": "Netherlands",
+      "latitude": 52.3888,
+      "longitude": 4.5409
+    },
+    {
+      "id": "nurburgring",
+      "name": "Nürburgring",
+      "country": "Germany",
+      "latitude": 50.3356,
+      "longitude": 6.9475
+    },
+    {
+      "id": "monza",
+      "name": "Monza",
+      "country": "Italy",
+      "latitude": 45.6156,
+      "longitude": 9.2811
+    },
+    {
+      "id": "brands-hatch",
+      "name": "Brands Hatch",
+      "country": "United Kingdom",
+      "latitude": 51.3569,
+      "longitude": 0.2631
+    }
+  ],
+  "cars": [
+    {
+      "id": "porsche-992-gt3",
+      "name": "Porsche 992.2 GT3 Cup",
+      "category": "GT3",
+      "manufacturer": "Porsche"
+    },
+    {
+      "id": "ferrari-296-gt3",
+      "name": "Ferrari 296 GT3",
+      "category": "GT3",
+      "manufacturer": "Ferrari"
+    },
+    {
+      "id": "bmw-m4-gt3",
+      "name": "BMW M4 GT3",
+      "category": "GT3",
+      "manufacturer": "BMW"
+    },
+    {
+      "id": "mercedes-amg-gt4",
+      "name": "Mercedes-AMG GT4",
+      "category": "GT4",
+      "manufacturer": "Mercedes"
+    },
+    {
+      "id": "porsche-718-gt4",
+      "name": "Porsche 718 Cayman GT4",
+      "category": "GT4",
+      "manufacturer": "Porsche"
+    }
+  ],
+  "setups": [
+    {
+      "id": "setup-porsche-gt3-spa",
+      "carId": "porsche-992-gt3",
+      "circuitId": "spa",
+      "name": "Spa Baseline",
+      "createdAt": "2026-03-15T10:00:00Z",
+      "tyres": {
+        "compound": "Dry",
+        "tyreSet": 1,
+        "pressureFL": 27.5,
+        "pressureFR": 27.5,
+        "pressureRL": 27.2,
+        "pressureRR": 27.2
+      },
+      "electronics": {
+        "tc1": 4,
+        "tc2": 5,
+        "abs": 3,
+        "engineMap": 1
+      },
+      "mechanical": {
+        "antiRollBarFront": 3,
+        "antiRollBarRear": 2,
+        "brakeBias": 62,
+        "brakePower": 90,
+        "diffPreload": 120,
+        "steeringRatio": 14
+      },
+      "dampers": {
+        "bumpFL": 7,
+        "bumpFR": 7,
+        "bumpRL": 6,
+        "bumpRR": 6,
+        "reboundFL": 9,
+        "reboundFR": 9,
+        "reboundRL": 8,
+        "reboundRR": 8
+      },
+      "aero": {
+        "rideHeightFront": 56,
+        "rideHeightRear": 64,
+        "splitter": 2,
+        "rearWing": 7,
+        "brakeDuctsFront": 3,
+        "brakeDuctsRear": 2
+      },
+      "alignment": {
+        "camberFL": -3.5,
+        "camberFR": -3.5,
+        "camberRL": -3,
+        "camberRR": -3,
+        "toeFL": -0.05,
+        "toeFR": 0.05,
+        "toeRL": 0.1,
+        "toeRR": 0.1,
+        "casterLF": 7.2,
+        "casterRF": 7.2
+      },
+      "notes": "Safe baseline setup for Spa. Good for learning the track.",
+      "photos": [
+        "file:///var/mobile/Containers/Data/Application/07DCABFE-32AF-4A09-A485-9B59E45717AB/Library/Caches/ExponentExperienceData/@anonymous/pitwall-0b6a564f-fb4c-4ede-89c5-93dd8b24ebad/ImagePicker/94AE8C10-9242-46F5-A7DF-9772DA156770.jpg"
+      ]
+    },
+    {
+      "id": "setup-porsche-gt3-zandvoort",
+      "carId": "porsche-992-gt3",
+      "circuitId": "zandvoort",
+      "name": "Zandvoort Race",
+      "createdAt": "2026-03-20T14:30:00Z",
+      "tyres": {
+        "compound": "Dry",
+        "tyreSet": 2,
+        "pressureFL": 27.8,
+        "pressureFR": 27.6,
+        "pressureRL": 27.3,
+        "pressureRR": 27.1
+      },
+      "electronics": {
+        "tc1": 3,
+        "tc2": 4,
+        "abs": 2,
+        "engineMap": 1
+      },
+      "mechanical": {
+        "antiRollBarFront": 4,
+        "antiRollBarRear": 3,
+        "brakeBias": 56.4,
+        "brakePower": 92,
+        "diffPreload": 140,
+        "steeringRatio": 13
+      },
+      "dampers": {
+        "bumpFL": 8,
+        "bumpFR": 8,
+        "bumpRL": 7,
+        "bumpRR": 7,
+        "reboundFL": 10,
+        "reboundFR": 10,
+        "reboundRL": 9,
+        "reboundRR": 9
+      },
+      "aero": {
+        "rideHeightFront": 58,
+        "rideHeightRear": 66,
+        "splitter": 3,
+        "rearWing": 8,
+        "brakeDuctsFront": 2,
+        "brakeDuctsRear": 2
+      },
+      "alignment": {
+        "camberFL": -3.8,
+        "camberFR": -3.8,
+        "camberRL": -3.2,
+        "camberRR": -3.2,
+        "toeFL": -0.08,
+        "toeFR": 0.08,
+        "toeRL": 0.12,
+        "toeRR": 0.12,
+        "casterLF": 7.4,
+        "casterRF": 7.4
+      },
+      "notes": "High downforce for the banked corners. Stiff setup."
+    },
+    {
+      "id": "setup-ferrari-gt3-spa",
+      "carId": "ferrari-296-gt3",
+      "circuitId": "spa",
+      "name": "Spa Quali",
+      "createdAt": "2026-03-18T09:00:00Z",
+      "tyres": {
+        "compound": "Dry",
+        "tyreSet": 3,
+        "pressureFL": 27.3,
+        "pressureFR": 27.3,
+        "pressureRL": 27,
+        "pressureRR": 27
+      },
+      "electronics": {
+        "tc1": 3,
+        "tc2": 4,
+        "abs": 2,
+        "engineMap": 1
+      },
+      "mechanical": {
+        "antiRollBarFront": 2,
+        "antiRollBarRear": 2,
+        "brakeBias": 58.2,
+        "brakePower": 88,
+        "diffPreload": 100,
+        "steeringRatio": 14
+      },
+      "dampers": {
+        "bumpFL": 6,
+        "bumpFR": 6,
+        "bumpRL": 5,
+        "bumpRR": 5,
+        "reboundFL": 8,
+        "reboundFR": 8,
+        "reboundRL": 7,
+        "reboundRR": 7
+      },
+      "aero": {
+        "rideHeightFront": 55,
+        "rideHeightRear": 62,
+        "splitter": 1,
+        "rearWing": 6,
+        "brakeDuctsFront": 3,
+        "brakeDuctsRear": 3
+      },
+      "alignment": {
+        "camberFL": -3.6,
+        "camberFR": -3.6,
+        "camberRL": -2.8,
+        "camberRR": -2.8,
+        "toeFL": -0.04,
+        "toeFR": 0.04,
+        "toeRL": 0.08,
+        "toeRR": 0.08,
+        "casterLF": 7,
+        "casterRF": 7
+      },
+      "notes": "Low downforce quali setup. Fast on the straights."
+    },
+    {
+      "id": "setup-bmw-gt3-monza",
+      "carId": "bmw-m4-gt3",
+      "circuitId": "monza",
+      "name": "Monza Low Drag",
+      "createdAt": "2026-04-01T11:00:00Z",
+      "tyres": {
+        "compound": "Dry",
+        "tyreSet": 51,
+        "pressureFL": 27.6,
+        "pressureFR": 30.7,
+        "pressureRL": 27.4,
+        "pressureRR": 27.4
+      },
+      "electronics": {
+        "tc1": 5,
+        "tc2": 6,
+        "abs": 4,
+        "engineMap": 1
+      },
+      "mechanical": {
+        "antiRollBarFront": 3,
+        "antiRollBarRear": 3,
+        "brakeBias": 62,
+        "brakePower": 95,
+        "diffPreload": 110,
+        "steeringRatio": 15
+      },
+      "dampers": {
+        "bumpFL": 5,
+        "bumpFR": 5,
+        "bumpRL": 5,
+        "bumpRR": 5,
+        "reboundFL": 7,
+        "reboundFR": 7,
+        "reboundRL": 7,
+        "reboundRR": 7
+      },
+      "aero": {
+        "rideHeightFront": 60,
+        "rideHeightRear": 68,
+        "splitter": 0,
+        "rearWing": 3,
+        "brakeDuctsFront": 4,
+        "brakeDuctsRear": 3
+      },
+      "alignment": {
+        "camberFL": -3.2,
+        "camberFR": -3.2,
+        "camberRL": -2.5,
+        "camberRR": -2.5,
+        "toeFL": -0.02,
+        "toeFR": 0.02,
+        "toeRL": 0.06,
+        "toeRR": 0.06,
+        "casterLF": 6.8,
+        "casterRF": 6.8
+      },
+      "notes": "Minimum drag for Monza straights. Careful in the chicanes."
+    },
+    {
+      "id": "setup-mercedes-gt4-zolder",
+      "carId": "mercedes-amg-gt4",
+      "circuitId": "zolder",
+      "name": "Zolder Balanced",
+      "createdAt": "2026-04-05T15:00:00Z",
+      "tyres": {
+        "compound": "Dry",
+        "tyreSet": 2,
+        "pressureFL": 26.8,
+        "pressureFR": 30.1,
+        "pressureRL": 26.5,
+        "pressureRR": 26.5
+      },
+      "electronics": {
+        "tc1": 5,
+        "tc2": 5,
+        "abs": 4,
+        "engineMap": 3
+      },
+      "mechanical": {
+        "antiRollBarFront": 2,
+        "antiRollBarRear": 2,
+        "brakeBias": 55,
+        "brakePower": 85,
+        "diffPreload": 80,
+        "steeringRatio": 14
+      },
+      "dampers": {
+        "bumpFL": 6,
+        "bumpFR": 6,
+        "bumpRL": 5,
+        "bumpRR": 5,
+        "reboundFL": 8,
+        "reboundFR": 8,
+        "reboundRL": 7,
+        "reboundRR": 7
+      },
+      "aero": {
+        "rideHeightFront": 62,
+        "rideHeightRear": 70,
+        "splitter": 2,
+        "rearWing": 5,
+        "brakeDuctsFront": 3,
+        "brakeDuctsRear": 2
+      },
+      "alignment": {
+        "camberFL": -2.8,
+        "camberFR": -2.8,
+        "camberRL": -2.2,
+        "camberRR": -2.2,
+        "toeFL": -0.06,
+        "toeFR": 0.06,
+        "toeRL": 0.1,
+        "toeRR": 0.1,
+        "casterLF": 6.5,
+        "casterRF": 6.5
+      },
+      "notes": "Safe and balanced GT4 setup for Zolder. Good for practice."
+    },
+    {
+      "id": "setup-porsche-gt4-brands",
+      "carId": "porsche-718-gt4",
+      "circuitId": "brands-hatch",
+      "name": "Brands Hatch Aggressive",
+      "createdAt": "2026-04-08T12:00:00Z",
+      "tyres": {
+        "compound": "Dry",
+        "tyreSet": 2,
+        "pressureFL": 26.5,
+        "pressureFR": 26.3,
+        "pressureRL": 26,
+        "pressureRR": 25.8
+      },
+      "electronics": {
+        "tc1": 4,
+        "tc2": 4,
+        "abs": 4,
+        "engineMap": 2
+      },
+      "mechanical": {
+        "antiRollBarFront": 4,
+        "antiRollBarRear": 3,
+        "brakeBias": 54.6,
+        "brakePower": 88,
+        "diffPreload": 100,
+        "steeringRatio": 13
+      },
+      "dampers": {
+        "bumpFL": 9,
+        "bumpFR": 9,
+        "bumpRL": 7,
+        "bumpRR": 7,
+        "reboundFL": 11,
+        "reboundFR": 11,
+        "reboundRL": 9,
+        "reboundRR": 9
+      },
+      "aero": {
+        "rideHeightFront": 58,
+        "rideHeightRear": 65,
+        "splitter": 3,
+        "rearWing": 7,
+        "brakeDuctsFront": 2,
+        "brakeDuctsRear": 2
+      },
+      "alignment": {
+        "camberFL": -3,
+        "camberFR": -3,
+        "camberRL": -2.5,
+        "camberRR": -2.5,
+        "toeFL": -0.1,
+        "toeFR": 0.1,
+        "toeRL": 0.15,
+        "toeRR": 0.15,
+        "casterLF": 7,
+        "casterRF": 7
+      },
+      "notes": "Aggressive setup for the tight Brands Hatch layout. Sharp turn-in."
+    },
+    {
+      "carId": "porsche-992-gt3",
+      "circuitId": "zolder",
+      "name": "Circuit Zolder TEST SETUP",
+      "createdAt": "2026-04-14T13:35:30.435Z",
+      "tyres": {
+        "compound": "Dry",
+        "tyreSet": 1,
+        "pressureFL": 27.5,
+        "pressureFR": 27.5,
+        "pressureRL": 27.5,
+        "pressureRR": 27.5
+      },
+      "electronics": {
+        "tc1": 5,
+        "tc2": 3,
+        "abs": 5,
+        "engineMap": 1
+      },
+      "mechanical": {
+        "antiRollBarFront": 3,
+        "antiRollBarRear": 3,
+        "brakeBias": 56.4,
+        "brakePower": 100,
+        "diffPreload": 100,
+        "steeringRatio": 14
+      },
+      "dampers": {
+        "bumpFL": 5,
+        "bumpFR": 5,
+        "bumpRL": 5,
+        "bumpRR": 5,
+        "reboundFL": 8,
+        "reboundFR": 8,
+        "reboundRL": 8,
+        "reboundRR": 8
+      },
+      "aero": {
+        "rideHeightFront": 62,
+        "rideHeightRear": 68,
+        "splitter": 2,
+        "rearWing": 5,
+        "brakeDuctsFront": 2,
+        "brakeDuctsRear": 2
+      },
+      "alignment": {
+        "camberFL": -3,
+        "camberFR": -3,
+        "camberRL": -2.5,
+        "camberRR": -2.5,
+        "toeFL": 0,
+        "toeFR": 0,
+        "toeRL": 0.1,
+        "toeRR": 0.1,
+        "casterLF": 7,
+        "casterRF": 7
+      },
+      "id": "CPbJqmtfDIc",
+      "photos": [
+        "file:///var/mobile/Containers/Data/Application/07DCABFE-32AF-4A09-A485-9B59E45717AB/Library/Caches/ExponentExperienceData/@anonymous/pitwall-0b6a564f-fb4c-4ede-89c5-93dd8b24ebad/ImagePicker/FB50AD39-AF59-4FC8-823F-90707D703635.jpg"
+      ],
+      "notes": "Ditis een note"
+    },
+    {
+      "carId": "bmw-m4-gt3",
+      "name": "Test",
+      "createdAt": "2026-04-15T09:37:10.761Z",
+      "tyres": {
+        "compound": "",
+        "tyreSet": 0,
+        "pressureFL": 0,
+        "pressureFR": 0,
+        "pressureRL": 0,
+        "pressureRR": 0
+      },
+      "electronics": {
+        "tc1": 0,
+        "tc2": 0,
+        "abs": 0,
+        "engineMap": 0
+      },
+      "mechanical": {
+        "antiRollBarFront": 0,
+        "antiRollBarRear": 0,
+        "brakeBias": 0,
+        "brakePower": 0,
+        "diffPreload": 0,
+        "steeringRatio": 0
+      },
+      "dampers": {
+        "bumpFL": 0,
+        "bumpFR": 0,
+        "bumpRL": 0,
+        "bumpRR": 0,
+        "reboundFL": 0,
+        "reboundFR": 0,
+        "reboundRL": 0,
+        "reboundRR": 0
+      },
+      "aero": {
+        "rideHeightFront": 0,
+        "rideHeightRear": 0,
+        "splitter": 0,
+        "rearWing": 0,
+        "brakeDuctsFront": 0,
+        "brakeDuctsRear": 0
+      },
+      "alignment": {
+        "camberFL": 0,
+        "camberFR": 0,
+        "camberRL": 0,
+        "camberRR": 0,
+        "toeFL": 0,
+        "toeFR": 0,
+        "toeRL": 0,
+        "toeRR": 0,
+        "casterLF": 0,
+        "casterRF": 0
+      },
+      "id": "fEFm5tVLbZ8"
+    }
+  ],
+  "sessions": [
+    {
+      "circuitId": "zolder",
+      "carId": "porsche-992-gt3",
+      "setupId": "CPbJqmtfDIc",
+      "date": "2026-04-14T13:37:57.976Z",
+      "weather": {
+        "temperature": 16.8,
+        "humidity": 49,
+        "windSpeed": 1.9,
+        "description": "few clouds",
+        "icon": "02d"
+      },
+      "photos": [],
+      "id": "k1IrePkdwuk"
+    },
+    {
+      "circuitId": "zolder",
+      "carId": "bmw-m4-gt3",
+      "setupId": "setup-bmw-gt3-monza",
+      "date": "2026-04-14T13:40:43.306Z",
+      "weather": {
+        "temperature": 16.8,
+        "humidity": 49,
+        "windSpeed": 1.9,
+        "description": "few clouds",
+        "icon": "02d"
+      },
+      "photos": [],
+      "id": "9cJTYzKrGKw"
+    },
+    {
+      "circuitId": "zolder",
+      "carId": "porsche-992-gt3",
+      "setupId": "CPbJqmtfDIc",
+      "date": "2026-04-14T13:59:57.655Z",
+      "weather": {
+        "temperature": 16.8,
+        "humidity": 49,
+        "windSpeed": 1.9,
+        "description": "few clouds",
+        "icon": "02d"
+      },
+      "id": "mI_xCPrEBio"
+    },
+    {
+      "circuitId": "zolder",
+      "carId": "porsche-992-gt3",
+      "setupId": "CPbJqmtfDIc",
+      "date": "2026-04-14T14:08:22.863Z",
+      "weather": {
+        "temperature": 16.8,
+        "humidity": 48,
+        "windSpeed": 1.9,
+        "description": "few clouds",
+        "icon": "02d"
+      },
+      "id": "PhjpdKKJ0B4"
+    },
+    {
+      "circuitId": "zolder",
+      "carId": "porsche-992-gt3",
+      "setupId": "CPbJqmtfDIc",
+      "date": "2026-04-14T14:09:25.292Z",
+      "weather": {
+        "temperature": 16.8,
+        "humidity": 48,
+        "windSpeed": 1.9,
+        "description": "few clouds",
+        "icon": "02d"
+      },
+      "id": "9B43Gaco9qM"
+    },
+    {
+      "circuitId": "zolder",
+      "carId": "ferrari-296-gt3",
+      "setupId": "setup-ferrari-gt3-spa",
+      "date": "2026-04-14T17:32:51.866Z",
+      "weather": {
+        "temperature": 17.2,
+        "humidity": 51,
+        "windSpeed": 0.7,
+        "description": "few clouds",
+        "icon": "02d"
+      },
+      "id": "1o3FfnvyBrE"
+    },
+    {
+      "circuitId": "zolder",
+      "carId": "bmw-m4-gt3",
+      "setupId": "setup-bmw-gt3-monza",
+      "date": "2026-04-14T17:53:32.913Z",
+      "weather": {
+        "temperature": 17.2,
+        "humidity": 51,
+        "windSpeed": 0.7,
+        "description": "few clouds",
+        "icon": "02d"
+      },
+      "id": "5kxmlalxqpw"
+    },
+    {
+      "circuitId": "spa",
+      "carId": "mercedes-amg-gt4",
+      "setupId": "setup-mercedes-gt4-zolder",
+      "date": "2026-06-03T14:13:06.307Z",
+      "weather": {
+        "temperature": 17.2,
+        "humidity": 66,
+        "windSpeed": 5.5,
+        "description": "overcast clouds",
+        "icon": "04d"
+      },
+      "id": "orgfMdOzBUU"
+    },
+    {
+      "circuitId": "zolder",
+      "carId": "porsche-992-gt3",
+      "setupId": "CPbJqmtfDIc",
+      "date": "2026-06-04T11:25:47.774Z",
+      "weather": {
+        "temperature": 17.2,
+        "humidity": 51,
+        "windSpeed": 4.4,
+        "description": "overcast clouds",
+        "icon": "04d"
+      },
+      "id": "GAOlUhl_3w4"
+    },
+    {
+      "circuitId": "zandvoort",
+      "carId": "bmw-m4-gt3",
+      "setupId": "setup-bmw-gt3-monza",
+      "date": "2026-06-04T11:25:49.570Z",
+      "weather": {
+        "temperature": 13.2,
+        "humidity": 50,
+        "windSpeed": 2.2,
+        "description": "overcast clouds",
+        "icon": "04d"
+      },
+      "id": "ApgHxqT7KM8"
+    },
+    {
+      "circuitId": "zolder",
+      "carId": "bmw-m4-gt3",
+      "setupId": "setup-bmw-gt3-monza",
+      "date": "2026-06-04T15:41:58.081Z",
+      "weather": {
+        "temperature": 19.1,
+        "humidity": 70,
+        "windSpeed": 8.2,
+        "description": "scattered clouds",
+        "icon": "03d"
+      },
+      "id": "gFe62kU53G0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
